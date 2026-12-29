@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jinchaejapchae.aioffice",
+      "sha256_cert_fingerprints": ["7A:90:C1:D7:A1:B9:DF:21:93:8C:1F:8E:FE:14:E1:B6:E6:5E:BB:14:78:14:CC:35:06:C2:DD:93:74:1A:FF:A2"]
+    }
+  }
+]
